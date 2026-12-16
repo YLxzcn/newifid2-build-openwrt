@@ -60,7 +60,7 @@ jobs:
         working-directory: /workdir
         if: ${{ steps.init.outputs.status }} == 'success' && !cancelled()
         run: |
-          REPO_URL="https://github.com"
+          REPO_URL="https://github.com/coolsnowwolf/lede"
           REPO_BRANCH="master"
           git clone -q --single-branch --depth=1 --branch=${REPO_BRANCH} ${REPO_URL} openwrt
           ln -sf /workdir/openwrt ${GITHUB_WORKSPACE}/openwrt
